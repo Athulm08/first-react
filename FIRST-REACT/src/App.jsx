@@ -1,0 +1,34 @@
+import React from 'react';
+//import Greeting from './components/Greeting.jsx';
+ import Profile from './components/profile.jsx';
+// import Welcome from './components/Welcome.jsx';
+import ProfileList from './components/profileList.jsx';
+
+function App() {
+  const person1 = {
+    name: "John",
+    age: 30,
+    city: "New York",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmkpUYoVWJWHYI4dV0Ogd7vZlhNboW_T3NjdxueQAEkl0JEzUzWBI16bJe3DhoBG4Tc58&usqp=CAU"
+  };
+  const person2 = {
+    name: "Siddharth",
+    age: 35,
+    city: "kerala",
+    img: "https://i.pinimg.com/736x/9d/b8/85/9db8859995de2219be249b96309d3286.jpg"
+  };
+
+  return (
+    <>
+     
+
+      {/* Render the Profile component and pass person1 as props */}
+      {/* <Profile person={person1} />
+      <Profile person={person2} />
+       */}
+      <ProfileList />
+    </>
+  );
+}
+
+export default App;

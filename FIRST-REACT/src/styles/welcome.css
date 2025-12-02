@@ -1,0 +1,18 @@
+.main {
+    display:flex;
+    margin: 10px;
+    background-color: #e0f7fa;
+    padding: 20px;
+    border-radius: 10px;
+}
+.wimg {
+    width: 150px;
+    height: auto;
+    margin-right: 15px;
+    border-radius: 8px;
+}
+.simg {
+    width: 150px;      /* narrower */
+    height: auto;    /* shorter */
+    border-radius: 2px; /* smaller rounding */
+}
