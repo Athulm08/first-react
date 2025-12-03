@@ -1,17 +1,17 @@
-import React from "react";
-import Profile from "./profile.jsx";
-import contacts from "../data/contact.js";   // ✅ fixed import
+// import React from "react";
+// import Profile from "./profile.jsx";
+// import contacts from "../data/contact.js";   // ✅ fixed import
 
-const ProfileList = () => {
-  console.log(contacts);
+// const ProfileList = () => {
+//   console.log(contacts);
 
-  return (
-    <div>
-      {contacts.map((item) => (
-        <Profile key={item.id} person={item} />
-      ))}
-    </div>
-  );
-};
+//   return (
+//     <div>
+//       {contacts.map((item) => (
+//         <Profile key={item.id} person={item} />
+//       ))}
+//     </div>
+//   );
+// };
 
-export default ProfileList;
+// export default ProfileList;
