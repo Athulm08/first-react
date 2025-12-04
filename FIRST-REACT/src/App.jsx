@@ -6,8 +6,10 @@ import React from 'react';
 //  import Tasks from './components/tasks.jsx';
 // import Event from './components/Event';
 // import Counter from './components/counter.jsx';
-import User from './components/User.jsx';
-
+// import User from './components/User.jsx';
+// import Simpleform from './components/simpleform.jsx';
+// import MultiFieldForm from './components/multistate.jsx';
+import Ui from './components/ui.jsx';
 
 function App() {
   // const person1 = {
@@ -37,12 +39,16 @@ function App() {
       {/* <counter/> */}
 
       {/* <Counter size={10}/>   */}
-      {/* <User/> */}
+       {/* <User/> 
 
-       <h1 class="text-3xl font-bold underline" >
+       <h1 className="text-3xl font-bold underline text-" >
        
     Hello world!
-  </h1>
+  </h1> */}
+  {/* <Simpleform /> */}
+  {/* <MultiFieldForm /> */}
+  <Ui />
+  
     </>
   );
 }
